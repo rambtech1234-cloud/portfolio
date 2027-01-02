@@ -1,0 +1,1107 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R. Ramana | Assistant Professor &amp; IT Professional</title>
+    <meta
+      name="description"
+      content="Official portfolio of R. Ramana, an experienced Computer Engineering Assistant Professor and IT Professional based in Chennai, Tamil Nadu, India."
+    />
+    <meta
+      name="keywords"
+      content="R. Ramana, Assistant Professor, Computer Engineering, IT Professional, Panimalar Engineering College, Chennai, Portfolio"
+    />
+    <meta name="author" content="R. Ramana" />
+    <meta property="og:title" content="R. Ramana | Assistant Professor &amp; IT Professional" />
+    <meta
+      property="og:description"
+      content="Passionate about teaching, technology and developing the next generation of IT professionals."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- System Editorial Typography (No external Google Fonts) -->
+
+    <!-- Default to light (White & Gold) unless user explicitly saved dark -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                50: '#FBF8F1',
+                100: '#F5EEDB',
+                200: '#E8D8B0',
+                300: '#D9BC7A',
+                400: '#C9A14A',
+                500: '#B4832C',
+                600: '#96681D',
+                700: '#785015',
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body class="min-h-screen flex flex-col bg-white text-stone-900 antialiased selection:bg-gold-500 selection:text-white dark:bg-[#11100E] dark:text-stone-100 transition-colors duration-300">
+    <!-- Sticky Navigation Bar -->
+    <header
+      id="site-header"
+      class="sticky top-0 z-50 transition-all duration-300 bg-white/95 dark:bg-[#11100E]/95 backdrop-blur-md border-b border-stone-200/80 dark:border-stone-800"
+    >
+      <nav
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+        aria-label="Primary Navigation"
+      >
+        <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+          <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-stone-900 dark:bg-gold-500 text-gold-300 dark:text-stone-950 border border-gold-500/40 transition-transform group-hover:scale-105">
+            <i data-lucide="graduation-cap" class="h-5 w-5"></i>
+          </span>
+          <span class="font-display font-bold text-xl tracking-tight text-stone-900 dark:text-white">
+            R. <span class="text-gold-600 dark:text-gold-400">Ramana</span>
+          </span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center gap-1">
+          <a href="#about" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-gold-50 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/70 transition-colors">About</a>
+          <a href="#education" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-gold-50 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/70 transition-colors">Education</a>
+          <a href="#experience" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-gold-50 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/70 transition-colors">Experience</a>
+          <a href="#skills" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-gold-50 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/70 transition-colors">Skills</a>
+          <a href="#interests" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-gold-50 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/70 transition-colors">Interests</a>
+          <a href="#contact" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-gold-50 dark:text-stone-300 dark:hover:text-white dark:hover:bg-stone-800/70 transition-colors">Contact</a>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2">
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            class="p-2.5 rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 text-stone-700 dark:text-stone-300 hover:border-gold-400 transition-colors cursor-pointer"
+          >
+            <i id="theme-icon-sun" data-lucide="sun" class="h-4 w-4 text-gold-400 hidden"></i>
+            <i id="theme-icon-moon" data-lucide="moon" class="h-4 w-4"></i>
+          </button>
+
+          <a
+            href="R_Ramana_Resume.pdf"
+            download="R_Ramana_Resume.pdf"
+            class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold bg-gold-500 hover:bg-gold-600 text-white shadow-sm transition-colors"
+          >
+            <i data-lucide="download" class="h-4 w-4"></i>
+            <span>Resume</span>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="md:hidden p-2.5 rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 text-stone-700 dark:text-stone-300 cursor-pointer"
+          >
+            <i id="menu-icon-open" data-lucide="menu" class="h-5 w-5"></i>
+            <i id="menu-icon-close" data-lucide="x" class="h-5 w-5 hidden"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Dropdown -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden border-t border-stone-200 dark:border-stone-800 bg-white dark:bg-[#11100E] px-4 py-4 space-y-1.5"
+      >
+        <a href="#about" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-gold-50 dark:text-stone-300 dark:hover:bg-stone-800/70">About</a>
+        <a href="#education" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-gold-50 dark:text-stone-300 dark:hover:bg-stone-800/70">Education</a>
+        <a href="#experience" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-gold-50 dark:text-stone-300 dark:hover:bg-stone-800/70">Experience</a>
+        <a href="#skills" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-gold-50 dark:text-stone-300 dark:hover:bg-stone-800/70">Skills</a>
+        <a href="#interests" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-gold-50 dark:text-stone-300 dark:hover:bg-stone-800/70">Interests</a>
+        <a href="#contact" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-stone-700 hover:bg-gold-50 dark:text-stone-300 dark:hover:bg-stone-800/70">Contact</a>
+        <a
+          href="R_Ramana_Resume.pdf"
+          download="R_Ramana_Resume.pdf"
+          class="flex items-center justify-center gap-2 w-full mt-2 px-4 py-2.5 rounded-lg text-sm font-semibold bg-gold-500 text-white"
+        >
+          <i data-lucide="download" class="h-4 w-4"></i>
+          <span>Download Resume</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section (Clean White & Gold) -->
+      <section
+        id="top"
+        class="relative pt-16 pb-20 sm:pt-24 sm:pb-28 bg-gradient-to-b from-gold-50/70 via-white to-white dark:from-[#171511] dark:via-[#11100E] dark:to-[#11100E] border-b border-stone-200/70 dark:border-stone-800"
+      >
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 text-center lg:text-left">
+              <p class="inline-block text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-4">
+                Academic &amp; Technical Portfolio
+              </p>
+
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-stone-900 dark:text-white">
+                R. RAMANA
+              </h1>
+              <p class="mt-2.5 text-base sm:text-lg font-semibold tracking-wide text-gold-600 dark:text-gold-400">
+                M.Tech., MBA, Ph.D. (Pursuing)
+              </p>
+
+              <div class="mt-3 mx-auto lg:mx-0 h-0.5 w-20 bg-gold-500"></div>
+
+              <p class="mt-5 text-base sm:text-lg lg:text-xl font-medium text-stone-700 dark:text-stone-200">
+                Assistant Professor – Computer Engineering | IT Professional | Technology Enthusiast
+              </p>
+
+              <blockquote class="mt-5 text-base sm:text-lg text-stone-600 dark:text-stone-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed italic border-l-0 lg:border-l-2 border-gold-500 lg:pl-4">
+                &ldquo;Passionate about teaching, technology and developing the next generation of IT professionals.&rdquo;
+              </blockquote>
+
+              <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                <a
+                  href="R_Ramana_Resume.pdf"
+                  download="R_Ramana_Resume.pdf"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg font-semibold text-white bg-gold-500 hover:bg-gold-600 shadow-sm transition-colors"
+                >
+                  <i data-lucide="download" class="h-5 w-5"></i>
+                  <span>Download Resume</span>
+                </a>
+
+                <a
+                  href="#contact"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg font-semibold text-stone-800 dark:text-stone-100 bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 hover:border-gold-500 dark:hover:border-gold-400 hover:text-gold-600 dark:hover:text-gold-400 transition-colors"
+                >
+                  <i data-lucide="mail" class="h-5 w-5"></i>
+                  <span>Contact Me</span>
+                </a>
+              </div>
+
+              <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-stone-600 dark:text-stone-400">
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="map-pin" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                  Chennai, Tamil Nadu, India
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                  M.Tech – Computer Science &amp; Engineering
+                </span>
+              </div>
+            </div>
+
+            <!-- Profile Photo (Classic White & Gold Frame) -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-72 sm:w-80">
+                <div class="rounded-2xl bg-white dark:bg-stone-900 border-2 border-gold-300 dark:border-gold-600/50 p-3 shadow-lg">
+                  <div class="rounded-xl overflow-hidden bg-stone-100 dark:bg-stone-800 aspect-[4/4.3]">
+                    <img
+                      src="assets/profile.jpg"
+                      alt="R. Ramana - Assistant Professor"
+                      class="w-full h-full object-cover object-top"
+                    />
+                  </div>
+                  <div class="pt-4 pb-1 text-center border-t border-gold-100 dark:border-stone-800 mt-3">
+                    <p class="font-display font-bold text-stone-900 dark:text-white text-lg">R. Ramana</p>
+                    <p class="text-xs font-semibold text-stone-600 dark:text-stone-300 mt-0.5">
+                      M.Tech., MBA, Ph.D. (Pursuing)
+                    </p>
+                    <p class="text-xs font-medium text-gold-600 dark:text-gold-400 mt-0.5">
+                      Assistant Professor &bull; Dept. of Computer Engineering
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me & Personal Strengths -->
+      <section id="about" class="py-20 bg-white dark:bg-[#11100E]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col max-w-2xl mb-12 text-center items-center mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-2">About Me</span>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 dark:text-white">Educator, Technologist &amp; Mentor</h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600 dark:text-stone-400 leading-relaxed">
+              Dedicated to academic excellence, practical software development, and empowering students for the IT industry.
+            </p>
+            <div class="mt-4 h-0.5 w-16 bg-gold-500"></div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-7 bg-gold-50/40 dark:bg-stone-900/70 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-8">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="user" class="h-5 w-5"></i>
+                </span>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white">Professional Overview</h3>
+              </div>
+
+              <div class="space-y-4 text-stone-700 dark:text-stone-300 leading-relaxed text-base">
+                <p>I am an experienced Computer Engineering Assistant Professor with a strong academic background in Information Technology and Computer Science.</p>
+                <p>I have experience in teaching computer engineering subjects, programming, software development and technical coordination.</p>
+                <p>I am passionate about sharing technical knowledge, guiding students and continuously learning emerging technologies.</p>
+                <p class="p-4 rounded-lg bg-white dark:bg-stone-900 border border-gold-300/80 dark:border-gold-600/40 text-stone-800 dark:text-stone-200 font-medium flex items-start gap-3">
+                  <i data-lucide="target" class="h-5 w-5 text-gold-600 dark:text-gold-400 shrink-0 mt-0.5"></i>
+                  <span>My objective is to contribute my knowledge and technical skills to an innovative and progressive organization.</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-white dark:bg-stone-900 border border-gold-300/80 dark:border-gold-600/40 rounded-xl p-6 sm:p-7 shadow-sm">
+                <div class="flex items-center gap-3 mb-5">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40">
+                    <i data-lucide="award" class="h-5 w-5"></i>
+                  </span>
+                  <div>
+                    <h3 class="text-lg font-bold text-stone-900 dark:text-white">Personal Strengths</h3>
+                    <p class="text-xs text-stone-500 dark:text-stone-400">Core attributes in teaching &amp; teamwork</p>
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center gap-2.5 p-3 rounded-lg bg-gold-50/50 dark:bg-stone-800/70 border border-stone-200/80 dark:border-stone-700/60">
+                    <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0"></i>
+                    <span class="text-sm font-medium text-stone-800 dark:text-stone-200">Positive Attitude</span>
+                  </div>
+                  <div class="flex items-center gap-2.5 p-3 rounded-lg bg-gold-50/50 dark:bg-stone-800/70 border border-stone-200/80 dark:border-stone-700/60">
+                    <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0"></i>
+                    <span class="text-sm font-medium text-stone-800 dark:text-stone-200">Hardworking</span>
+                  </div>
+                  <div class="flex items-center gap-2.5 p-3 rounded-lg bg-gold-50/50 dark:bg-stone-800/70 border border-stone-200/80 dark:border-stone-700/60">
+                    <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0"></i>
+                    <span class="text-sm font-medium text-stone-800 dark:text-stone-200">Team Collaboration</span>
+                  </div>
+                  <div class="flex items-center gap-2.5 p-3 rounded-lg bg-gold-50/50 dark:bg-stone-800/70 border border-stone-200/80 dark:border-stone-700/60">
+                    <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0"></i>
+                    <span class="text-sm font-medium text-stone-800 dark:text-stone-200">Communication</span>
+                  </div>
+                  <div class="flex items-center gap-2.5 p-3 rounded-lg bg-gold-50/50 dark:bg-stone-800/70 border border-stone-200/80 dark:border-stone-700/60">
+                    <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0"></i>
+                    <span class="text-sm font-medium text-stone-800 dark:text-stone-200">Knowledge Sharing</span>
+                  </div>
+                  <div class="flex items-center gap-2.5 p-3 rounded-lg bg-gold-50/50 dark:bg-stone-800/70 border border-stone-200/80 dark:border-stone-700/60">
+                    <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0"></i>
+                    <span class="text-sm font-medium text-stone-800 dark:text-stone-200">Adaptability</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-3">
+                <div class="flex items-center justify-between px-5 py-3.5 rounded-lg bg-gold-50/40 dark:bg-stone-900/70 border border-stone-200 dark:border-stone-800">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Academic Focus</span>
+                  <span class="text-sm font-bold text-stone-900 dark:text-white">Computer Engineering &amp; IT</span>
+                </div>
+                <div class="flex items-center justify-between px-5 py-3.5 rounded-lg bg-gold-50/40 dark:bg-stone-900/70 border border-stone-200 dark:border-stone-800">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Core Strength</span>
+                  <span class="text-sm font-bold text-stone-900 dark:text-white">Teaching &amp; Student Mentoring</span>
+                </div>
+                <div class="flex items-center justify-between px-5 py-3.5 rounded-lg bg-gold-50/40 dark:bg-stone-900/70 border border-stone-200 dark:border-stone-800">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Location</span>
+                  <span class="text-sm font-bold text-stone-900 dark:text-white">Chennai, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Educational Qualifications -->
+      <section id="education" class="py-20 bg-gold-50/40 dark:bg-[#161411] border-t border-stone-200/80 dark:border-stone-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col max-w-2xl mb-12 text-center items-center mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-2">Academic Background</span>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 dark:text-white">Educational Qualifications</h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600 dark:text-stone-400 leading-relaxed">
+              A strong academic foundation across Computer Science, Information Technology, and Engineering.
+            </p>
+            <div class="mt-4 h-0.5 w-16 bg-gold-500"></div>
+          </div>
+
+          <div class="relative">
+            <div aria-hidden="true" class="hidden sm:block absolute left-8 top-2 bottom-2 w-0.5 bg-gold-300 dark:bg-gold-700/60"></div>
+            <div class="space-y-6">
+              <!-- Ph.D. -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-gold-500 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-white"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Doctorate</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Ph.D. (Pursuing)</h3>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-500 text-white">
+                        Pursuing
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- MBA -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-stone-900 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Postgraduate</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">MBA (Master of Business Administration)</h3>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">
+                        <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2014
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-50 dark:bg-stone-800 text-gold-700 dark:text-gold-300 border border-gold-200 dark:border-gold-700/50">
+                        <i data-lucide="award" class="h-3.5 w-3.5"></i> CGPA: 8.7
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- M.Tech -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-stone-900 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Postgraduate</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">M.Tech – Computer Science and Engineering</h3>
+                      <p class="mt-1.5 flex items-center gap-2 text-sm sm:text-base text-stone-600 dark:text-stone-400">
+                        <i data-lucide="building-2" class="h-4 w-4 text-stone-400 shrink-0"></i>
+                        <span>Bharath University, Chennai</span>
+                      </p>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">
+                        <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2018
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-50 dark:bg-stone-800 text-gold-700 dark:text-gold-300 border border-gold-200 dark:border-gold-700/50">
+                        <i data-lucide="award" class="h-3.5 w-3.5"></i> CGPA: 8.6
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- B.Tech -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-stone-900 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Undergraduate</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">B.Tech – Information Technology</h3>
+                      <p class="mt-1.5 flex items-center gap-2 text-sm sm:text-base text-stone-600 dark:text-stone-400">
+                        <i data-lucide="building-2" class="h-4 w-4 text-stone-400 shrink-0"></i>
+                        <span>Karpaga Vinayaga College of Engineering and Technology</span>
+                      </p>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">
+                        <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2010
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-50 dark:bg-stone-800 text-gold-700 dark:text-gold-300 border border-gold-200 dark:border-gold-700/50">
+                        <i data-lucide="award" class="h-3.5 w-3.5"></i> 67.1%
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- DIT -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-stone-900 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Diploma</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Diploma in Information Technology (DIT)</h3>
+                      <p class="mt-1.5 flex items-center gap-2 text-sm sm:text-base text-stone-600 dark:text-stone-400">
+                        <i data-lucide="building-2" class="h-4 w-4 text-stone-400 shrink-0"></i>
+                        <span>Meenakshi Ammal Polytechnic College</span>
+                      </p>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">
+                        <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2007
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-50 dark:bg-stone-800 text-gold-700 dark:text-gold-300 border border-gold-200 dark:border-gold-700/50">
+                        <i data-lucide="award" class="h-3.5 w-3.5"></i> 82.6%
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- HSC -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-stone-900 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Higher Secondary</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">HSC</h3>
+                      <p class="mt-1.5 flex items-center gap-2 text-sm sm:text-base text-stone-600 dark:text-stone-400">
+                        <i data-lucide="building-2" class="h-4 w-4 text-stone-400 shrink-0"></i>
+                        <span>Hindu Higher Secondary School, Madurantakam</span>
+                      </p>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">
+                        <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2005
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-50 dark:bg-stone-800 text-gold-700 dark:text-gold-300 border border-gold-200 dark:border-gold-700/50">
+                        <i data-lucide="award" class="h-3.5 w-3.5"></i> 65%
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SSLC -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full bg-white dark:bg-stone-900 border-2 border-gold-500 shadow-sm">
+                  <i data-lucide="graduation-cap" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                </div>
+                <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+                    <div>
+                      <span class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded bg-gold-50 text-gold-700 border border-gold-200 dark:bg-stone-800 dark:text-gold-300 dark:border-gold-700/40 mb-2">Secondary</span>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">SSLC</h3>
+                      <p class="mt-1.5 flex items-center gap-2 text-sm sm:text-base text-stone-600 dark:text-stone-400">
+                        <i data-lucide="building-2" class="h-4 w-4 text-stone-400 shrink-0"></i>
+                        <span>Hindu Higher Secondary School, Madurantakam</span>
+                      </p>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">
+                        <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2003
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-bold bg-gold-50 dark:bg-stone-800 text-gold-700 dark:text-gold-300 border border-gold-200 dark:border-gold-700/50">
+                        <i data-lucide="award" class="h-3.5 w-3.5"></i> 70%
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Experience -->
+      <section id="experience" class="py-20 bg-white dark:bg-[#11100E] border-t border-stone-200/80 dark:border-stone-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col max-w-2xl mb-12 text-center items-center mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-2">Career Journey</span>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 dark:text-white">Professional Experience</h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600 dark:text-stone-400 leading-relaxed">
+              Experience in teaching Computer Engineering subjects, mentoring students, and coordinating academic and technical activities.
+            </p>
+            <div class="mt-4 h-0.5 w-16 bg-gold-500"></div>
+          </div>
+
+          <div class="relative">
+            <div aria-hidden="true" class="hidden sm:block absolute left-8 top-2 bottom-2 w-0.5 bg-gold-300 dark:bg-gold-700/60"></div>
+            <div class="space-y-8">
+              <!-- Experience 1 -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full border-2 shadow-sm bg-gold-500 border-gold-500 text-white">
+                  <i data-lucide="briefcase" class="h-4 w-4"></i>
+                </div>
+                <div class="bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Panimalar Engineering College</h3>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-semibold bg-gold-500 text-white">Current</span>
+                      </div>
+                      <p class="mt-1 text-base font-semibold text-gold-600 dark:text-gold-400">Assistant Professor – Department of Computer Engineering</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-700 shrink-0">
+                      <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> Present
+                    </span>
+                  </div>
+                  <ul class="space-y-2.5 pt-3 border-t border-stone-200/80 dark:border-stone-800">
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Delivering core Computer Engineering lectures and practical laboratory sessions.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Mentoring students on academic projects, programming fundamentals, and career readiness.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Coordinating departmental academic activities and curriculum implementation.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Experience 2: Panimalar Engineering College, Chennai City Campus -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full border-2 shadow-sm bg-white dark:bg-stone-900 border-gold-500 text-gold-600 dark:text-gold-400">
+                  <i data-lucide="briefcase" class="h-4 w-4"></i>
+                </div>
+                <div class="bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                    <div>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Panimalar Engineering College, Chennai City Campus</h3>
+                      <p class="mt-1 text-base font-semibold text-gold-600 dark:text-gold-400">Assistant Professor – Department of Computer Engineering</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-700 shrink-0">
+                      <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2022 – 2024
+                    </span>
+                  </div>
+                  <ul class="space-y-2.5 pt-3 border-t border-stone-200/80 dark:border-stone-800">
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Taught Computer Engineering subjects and programming laboratories.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Mentored students on academic projects and technical activities.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Experience 3: Panimalar Polytechnic College -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full border-2 shadow-sm bg-white dark:bg-stone-900 border-gold-500 text-gold-600 dark:text-gold-400">
+                  <i data-lucide="briefcase" class="h-4 w-4"></i>
+                </div>
+                <div class="bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                    <div>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Panimalar Polytechnic College</h3>
+                      <p class="mt-1 text-base font-semibold text-gold-600 dark:text-gold-400">Lecturer – Department of Computer Engineering</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-700 shrink-0">
+                      <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2021 – 2022
+                    </span>
+                  </div>
+                  <ul class="space-y-2.5 pt-3 border-t border-stone-200/80 dark:border-stone-800">
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Taught Computer Engineering subjects and programming laboratories.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Mentored students on academic projects and technical activities.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Experience 3: Meenakshi Krishnan Polytechnic College -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full border-2 shadow-sm bg-white dark:bg-stone-900 border-gold-500 text-gold-600 dark:text-gold-400">
+                  <i data-lucide="briefcase" class="h-4 w-4"></i>
+                </div>
+                <div class="bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                    <div>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Meenakshi Krishnan Polytechnic College</h3>
+                      <p class="mt-1 text-base font-semibold text-gold-600 dark:text-gold-400">Lecturer – Department of Computer Engineering</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-700 shrink-0">
+                      <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2018 – 2020
+                    </span>
+                  </div>
+                  <ul class="space-y-2.5 pt-3 border-t border-stone-200/80 dark:border-stone-800">
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Taught Computer Engineering subjects and programming laboratories.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Mentored students on academic projects and technical activities.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Experience 3 -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full border-2 shadow-sm bg-white dark:bg-stone-900 border-gold-500 text-gold-600 dark:text-gold-400">
+                  <i data-lucide="briefcase" class="h-4 w-4"></i>
+                </div>
+                <div class="bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                    <div>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">Meenakshi Ammal Polytechnic College, Uthiramerur</h3>
+                      <p class="mt-1 text-base font-semibold text-gold-600 dark:text-gold-400">Assistant Professor – Department of Computer Engineering</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-700 shrink-0">
+                      <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2011 – 2018
+                    </span>
+                  </div>
+                  <ul class="space-y-2.5 pt-3 border-t border-stone-200/80 dark:border-stone-800">
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Taught Computer Engineering subjects and programming labs.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Guided student project batches and supported technical assessments.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Participated in academic coordination and student development initiatives.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Experience 3 -->
+              <div class="relative sm:pl-20 group">
+                <div aria-hidden="true" class="hidden sm:flex absolute left-4 top-6 h-8 w-8 items-center justify-center rounded-full border-2 shadow-sm bg-white dark:bg-stone-900 border-gold-500 text-gold-600 dark:text-gold-400">
+                  <i data-lucide="briefcase" class="h-4 w-4"></i>
+                </div>
+                <div class="bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                    <div>
+                      <h3 class="text-lg sm:text-xl font-bold text-stone-900 dark:text-white">NCCT, Nungambakkam</h3>
+                      <p class="mt-1 text-base font-semibold text-gold-600 dark:text-gold-400">Technical Coordinator</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-700 shrink-0">
+                      <i data-lucide="calendar" class="h-3.5 w-3.5 text-gold-600 dark:text-gold-400"></i> 2010 – 2011
+                    </span>
+                  </div>
+                  <ul class="space-y-2.5 pt-3 border-t border-stone-200/80 dark:border-stone-800">
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Managed technical coordination and lab/training support operations.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5 text-sm sm:text-base text-stone-600 dark:text-stone-300">
+                      <i data-lucide="check-circle-2" class="h-4 w-4 text-gold-600 dark:text-gold-400 shrink-0 mt-1"></i>
+                      <span>Assisted learners and staff with software setups and technical guidance.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section id="skills" class="py-20 bg-gold-50/40 dark:bg-[#161411] border-t border-stone-200/80 dark:border-stone-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col max-w-2xl mb-12 text-center items-center mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-2">Technical Expertise</span>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 dark:text-white">Technical Skills</h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600 dark:text-stone-400 leading-relaxed">
+              Core programming languages, GUI tools, database systems, web technologies, and operating environments.
+            </p>
+            <div class="mt-4 h-0.5 w-16 bg-gold-500"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Programming -->
+            <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors flex flex-col">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="code-2" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-lg font-bold text-stone-900 dark:text-white">Programming</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">4 skills</p>
+                </div>
+              </div>
+              <div class="space-y-4 flex-1">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">C#.NET</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">ASP.NET</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">ADO.NET</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">C++</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- GUI Development -->
+            <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors flex flex-col">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="layout" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-lg font-bold text-stone-900 dark:text-white">GUI Development</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">1 skill</p>
+                </div>
+              </div>
+              <div class="space-y-4 flex-1">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Visual Basic 6.0</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Database -->
+            <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors flex flex-col">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="database" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-lg font-bold text-stone-900 dark:text-white">Database</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">2 skills</p>
+                </div>
+              </div>
+              <div class="space-y-4 flex-1">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">SQL Server 2008</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Database Management</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Web Technologies -->
+            <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors flex flex-col">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="globe" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-lg font-bold text-stone-900 dark:text-white">Web Technologies</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">3 skills</p>
+                </div>
+              </div>
+              <div class="space-y-4 flex-1">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">HTML</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Adobe Flash</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Dreamweaver</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Operating Systems -->
+            <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 shadow-sm hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors flex flex-col">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="monitor" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-lg font-bold text-stone-900 dark:text-white">Operating Systems</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">4 skills</p>
+                </div>
+              </div>
+              <div class="space-y-4 flex-1">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Windows XP</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Windows Vista</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Windows 7</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between"><span class="text-sm font-semibold text-stone-800 dark:text-stone-200">Windows 8</span><span class="h-2 w-2 rounded-full bg-gold-500"></span></div>
+                  <div class="h-1.5 w-full rounded-full bg-stone-100 dark:bg-stone-800 overflow-hidden"><div class="h-full w-full rounded-full bg-gold-500/85"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Areas of Interest, Training & Industrial Exposure -->
+      <section id="interests" class="py-20 bg-white dark:bg-[#11100E] border-t border-stone-200/80 dark:border-stone-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col max-w-2xl mb-12 text-center items-center mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-2">Focus &amp; Development</span>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 dark:text-white">Areas of Interest &amp; Training</h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600 dark:text-stone-400 leading-relaxed">
+              Domains of academic passion, continuous learning, professional training, and industrial exposure.
+            </p>
+            <div class="mt-4 h-0.5 w-16 bg-gold-500"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+            <div class="group bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 hover:bg-white dark:hover:bg-stone-900 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 mb-4">
+                <i data-lucide="book-open" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-lg font-bold text-stone-900 dark:text-white">Teaching and Learning</h3>
+              <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">Designing clear, engaging instruction for foundational and applied computing.</p>
+            </div>
+
+            <div class="group bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 hover:bg-white dark:hover:bg-stone-900 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 mb-4">
+                <i data-lucide="network" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-lg font-bold text-stone-900 dark:text-white">Computer Networking</h3>
+              <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">Exploring network architectures, protocols, and connected systems.</p>
+            </div>
+
+            <div class="group bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 hover:bg-white dark:hover:bg-stone-900 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 mb-4">
+                <i data-lucide="layers" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-lg font-bold text-stone-900 dark:text-white">Software Development</h3>
+              <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">Building structured, maintainable desktop and web applications.</p>
+            </div>
+
+            <div class="group bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 hover:bg-white dark:hover:bg-stone-900 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 mb-4">
+                <i data-lucide="terminal" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-lg font-bold text-stone-900 dark:text-white">Programming</h3>
+              <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">Writing clean logic and cultivating problem-solving skills in students.</p>
+            </div>
+
+            <div class="group bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 hover:bg-white dark:hover:bg-stone-900 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 mb-4">
+                <i data-lucide="users" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-lg font-bold text-stone-900 dark:text-white">Student Mentoring</h3>
+              <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">Guiding aspiring engineers through projects, academics, and growth.</p>
+            </div>
+
+            <div class="group bg-gold-50/35 dark:bg-stone-900/75 border border-stone-200 dark:border-stone-800 rounded-xl p-6 hover:bg-white dark:hover:bg-stone-900 hover:border-gold-400 dark:hover:border-gold-600/60 transition-colors">
+              <span class="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 mb-4">
+                <i data-lucide="sparkles" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-lg font-bold text-stone-900 dark:text-white">Emerging Technologies</h3>
+              <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">Continuously learning modern tools, frameworks, and industry practices.</p>
+            </div>
+          </div>
+
+          <!-- Professional Training & Industrial Exposure -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-gold-50/50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-gold-500 text-white">
+                  <i data-lucide="award" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-xl font-bold text-stone-900 dark:text-white">Professional Training</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">Specialized technical coursework</p>
+                </div>
+              </div>
+              <div class="bg-white dark:bg-stone-950/60 border border-stone-200 dark:border-stone-800 rounded-lg p-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-gold-600 dark:text-gold-400">Organization: DO IT</p>
+                <p class="mt-1 text-base font-bold text-stone-900 dark:text-white">Course: .NET Framework 2.0</p>
+              </div>
+            </div>
+
+            <div class="bg-gold-50/50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-6 sm:p-7">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-stone-900 dark:bg-gold-500 text-gold-300 dark:text-stone-950">
+                  <i data-lucide="building" class="h-5 w-5"></i>
+                </span>
+                <div>
+                  <h3 class="text-xl font-bold text-stone-900 dark:text-white">Industrial Exposure</h3>
+                  <p class="text-xs text-stone-500 dark:text-stone-400">Industry visits &amp; exposure</p>
+                </div>
+              </div>
+              <div class="space-y-3">
+                <div class="flex items-center gap-3 bg-white dark:bg-stone-950/60 border border-stone-200 dark:border-stone-800 rounded-lg p-4">
+                  <span class="h-2.5 w-2.5 rounded-full bg-gold-500 shrink-0"></span>
+                  <p class="text-base font-semibold text-stone-900 dark:text-white">Spiro Solutions, Chennai</p>
+                </div>
+                <div class="flex items-center gap-3 bg-white dark:bg-stone-950/60 border border-stone-200 dark:border-stone-800 rounded-lg p-4">
+                  <span class="h-2.5 w-2.5 rounded-full bg-gold-500 shrink-0"></span>
+                  <p class="text-base font-semibold text-stone-900 dark:text-white">CMS, Anna Nagar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-20 bg-gold-50/40 dark:bg-[#161411] border-t border-stone-200/80 dark:border-stone-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col max-w-2xl mb-12 text-center items-center mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 mb-2">Get In Touch</span>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 dark:text-white">Contact Me</h2>
+            <p class="mt-3 text-base sm:text-lg text-stone-600 dark:text-stone-400 leading-relaxed">
+              Open to academic collaborations, teaching opportunities, and technology discussions.
+            </p>
+            <div class="mt-4 h-0.5 w-16 bg-gold-500"></div>
+          </div>
+
+          <div class="max-w-xl mx-auto">
+            <div class="bg-white dark:bg-stone-900 border border-gold-300/80 dark:border-gold-600/40 rounded-xl p-6 sm:p-8 shadow-sm">
+              <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-6">Contact Information</h3>
+              <div class="space-y-5">
+                <div class="flex items-start gap-4">
+                  <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 shrink-0">
+                    <i data-lucide="user" class="h-5 w-5"></i>
+                  </span>
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Name</p>
+                    <p class="text-base font-bold text-stone-900 dark:text-white">R. Ramana</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 shrink-0">
+                    <i data-lucide="map-pin" class="h-5 w-5"></i>
+                  </span>
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Location</p>
+                    <p class="text-base font-semibold text-stone-800 dark:text-stone-200">Chennai, Tamil Nadu, India</p>
+                  </div>
+                </div>
+                <a
+                  href="mailto:rambtech1234@gmail.com"
+                  class="flex items-start gap-4 p-3 -mx-3 rounded-lg hover:bg-gold-50/70 dark:hover:bg-stone-800/70 transition-colors group"
+                >
+                  <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-gold-50 dark:bg-stone-800 text-gold-600 dark:text-gold-400 border border-gold-200 dark:border-gold-700/40 shrink-0 group-hover:bg-gold-500 group-hover:text-white transition-colors">
+                    <i data-lucide="mail" class="h-5 w-5"></i>
+                  </span>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Email</p>
+                    <p class="text-base font-semibold text-gold-600 dark:text-gold-400 group-hover:underline break-all">
+                      rambtech1234@gmail.com
+                    </p>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="h-4 w-4 text-stone-400 group-hover:text-gold-600 dark:group-hover:text-gold-400 shrink-0 mt-1"></i>
+                </a>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-stone-200 dark:border-stone-800 space-y-3">
+                <a
+                  href="mailto:rambtech1234@gmail.com"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-semibold text-white bg-gold-500 hover:bg-gold-600 shadow-sm transition-colors"
+                >
+                  <i data-lucide="mail" class="h-4 w-4"></i>
+                  <span>Email Me</span>
+                </a>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&to=rambtech1234@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-semibold text-stone-700 dark:text-stone-200 bg-stone-100 dark:bg-stone-800 hover:bg-stone-200 dark:hover:bg-stone-700 transition-colors"
+                >
+                  <i data-lucide="external-link" class="h-4 w-4 text-gold-600 dark:text-gold-400"></i>
+                  <span>Open in Gmail</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-300 border-t border-gold-600/30">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center pb-8 border-b border-stone-800">
+          <div class="flex flex-col items-center md:items-start text-center md:text-left">
+            <a href="#top" class="inline-flex items-center gap-2.5">
+              <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-gold-500 text-stone-950">
+                <i data-lucide="graduation-cap" class="h-5 w-5"></i>
+              </span>
+              <span class="font-display font-bold text-lg text-white">R. Ramana</span>
+            </a>
+            <p class="mt-2.5 text-sm text-stone-400 max-w-xs">
+              Assistant Professor &amp; IT Professional based in Chennai, Tamil Nadu, India.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+            <a href="#about" class="text-stone-400 hover:text-gold-300 transition-colors">About</a>
+            <a href="#education" class="text-stone-400 hover:text-gold-300 transition-colors">Education</a>
+            <a href="#experience" class="text-stone-400 hover:text-gold-300 transition-colors">Experience</a>
+            <a href="#skills" class="text-stone-400 hover:text-gold-300 transition-colors">Skills</a>
+            <a href="#interests" class="text-stone-400 hover:text-gold-300 transition-colors">Interests</a>
+            <a href="#contact" class="text-stone-400 hover:text-gold-300 transition-colors">Contact</a>
+          </div>
+
+          <div class="flex items-center justify-center md:justify-end gap-3">
+            <a href="mailto:rambtech1234@gmail.com" aria-label="Email R. Ramana" class="p-2.5 rounded-lg bg-stone-800 text-stone-300 hover:bg-gold-500 hover:text-stone-950 transition-colors">
+              <i data-lucide="mail" class="h-4 w-4"></i>
+            </a>
+            <a href="#github-placeholder" onclick="event.preventDefault()" aria-label="GitHub Profile Placeholder" title="GitHub (Placeholder)" class="p-2.5 rounded-lg bg-stone-800 text-stone-300 hover:bg-gold-500 hover:text-stone-950 transition-colors">
+              <i data-lucide="github" class="h-4 w-4"></i>
+            </a>
+            <a href="#website-placeholder" onclick="event.preventDefault()" aria-label="Website Placeholder" title="Website (Placeholder)" class="p-2.5 rounded-lg bg-stone-800 text-stone-300 hover:bg-gold-500 hover:text-stone-950 transition-colors">
+              <i data-lucide="globe" class="h-4 w-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-stone-400 text-center">
+          <p>&copy; 2026 R. Ramana. All Rights Reserved.</p>
+          <p>Designed with passion for Teaching and Technology.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <button
+      id="scroll-top-btn"
+      type="button"
+      aria-label="Scroll to top"
+      class="hidden fixed bottom-6 right-6 z-40 p-3 rounded-full bg-gold-500 text-white shadow-lg hover:bg-gold-600 transition-colors cursor-pointer"
+    >
+      <i data-lucide="arrow-up" class="h-5 w-5"></i>
+    </button>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
