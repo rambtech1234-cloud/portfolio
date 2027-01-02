@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ramana-r.netlify.app/sitemap.xml
+Sitemap: https://ramana-r.vercel.app/sitemap.xml
