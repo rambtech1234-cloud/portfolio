@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ramana.netlify.app/sitemap.xml
